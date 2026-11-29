@@ -62,9 +62,6 @@ a:focus-visible {
     background: var(--accent); 
     color: #08251f; 
 }
-.btn-primary:hover { transform: translateY(-3px); 
-    box-shadow: 0 8px 20px rgba(85, 224, 195, .3); 
-}
 .btn-outline { border: 1px solid var(--border); }
 
 /* Header */
@@ -148,8 +145,8 @@ a:focus-visible {
 .hero-img img { 
     position: relative; 
     z-index: 2; 
-    height: 250px;
-    width: 255px;
+    height: 350px;
+    width: 355px;
  }
 .red-shape {
   position: absolute;
