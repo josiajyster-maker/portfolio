@@ -50,6 +50,31 @@
           <span>+261 38 61 600 39</span>
         </a>
 
+        <form class="contact-form" aria-labelledby="contact-form-title" aria-describedby="contact-form-note">
+          <h2 id="contact-form-title">Envoyez-moi un message</h2>
+
+          <div class="contact-form-field">
+            <label for="contact-name">Nom</label>
+            <input id="contact-name" name="name" type="text" autocomplete="name" required>
+          </div>
+
+          <div class="contact-form-field">
+            <label for="contact-email">Adresse e-mail</label>
+            <input id="contact-email" name="email" type="email" autocomplete="email" required>
+          </div>
+
+          <div class="contact-form-field">
+            <label for="contact-message">Votre message</label>
+            <textarea id="contact-message" name="message" rows="5" required></textarea>
+          </div>
+
+          <button class="contact-submit" type="submit" disabled>Envoi bientôt disponible</button>
+          <p class="contact-form-note" id="contact-form-note">
+            L’envoi n’est pas encore activé. Vous pouvez me contacter directement par
+            <a href="mailto:andrimitahantsoa.ros@zurcher.edu.mg">e-mail</a>.
+          </p>
+        </form>
+
         <p class="contact-signature">Travaillons ensemble !</p>
         <a class="contact-back" href="../index.html">← Retour à l’accueil</a>
       </div>
